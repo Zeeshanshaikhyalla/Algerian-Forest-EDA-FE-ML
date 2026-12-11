@@ -53,3 +53,15 @@ python -m jupyterlab
 ## Evaluation Scope
 
 The models estimate FWI from recorded inputs, including fire-weather components and the observed fire/no-fire label. The reported scores come from a random holdout within the 2012 dataset. To evaluate future fire risk, a follow-up experiment would use only predictors available at forecast time and test on a later period.
+
+
+## Dataset Source
+
+Abid, F. (2019). Algerian Forest Fires [Dataset].
+UCI Machine Learning Repository.
+
+- Dataset: https://doi.org/10.24432/C5KW4N
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The original dataset was cleaned and transformed for
+exploratory analysis and regression modeling.
