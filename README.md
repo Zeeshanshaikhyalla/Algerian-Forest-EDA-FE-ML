@@ -31,12 +31,12 @@ The data covers Béjaïa and Sidi Bel Abbès from June to September 2012. The cl
 
 | File | Description |
 | --- | --- |
-| [EDA & FE.ipynb](EDA%20%26%20FE.ipynb) | Data cleaning, feature engineering, and exploratory plots |
-| [ML Model_trainning.ipynb](ML%20Model_trainning.ipynb) | Feature selection, scaling, model training, and evaluation |
-| [Algerian_forest_fires_dataset_UPDATE.csv](Algerian_forest_fires_dataset_UPDATE.csv) | Raw dataset |
-| [Algerian_forest_fires_cleaned_dataset.csv](Algerian_forest_fires_cleaned_dataset.csv) | Cleaned dataset used for training |
-| [scaler.pkl](scaler.pkl) | Serialized standard scaler |
-| [ridge.pkl](ridge.pkl) | The current notebook export cell saves the scaler to this file as well |
+| [EDA & FE.ipynb](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/EDA%20%26%20FE.ipynb) | Data cleaning and exploratory analysis |
+| [ML Model_trainning.ipynb](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/ML%20Model_trainning.ipynb) | Model training and evaluation |
+| [Raw Dataset](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/Algerian_forest_fires_dataset_UPDATE.csv) | Original dataset |
+| [Cleaned Dataset](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/Algerian_forest_fires_cleaned_dataset.csv) | Preprocessed dataset |
+| [scaler.pkl](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/scaler.pkl) | Trained StandardScaler |
+| [ridge.pkl](Algerian-Forest%20EDA%2C%20FE%20%26%20ML/ridge.pkl) | Ridge model export (pending correction) |
 
 ## Run Locally
 
